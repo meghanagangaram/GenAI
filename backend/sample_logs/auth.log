@@ -1,0 +1,20 @@
+May 15 08:12:34 server sshd[1234]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 15 08:12:36 server sshd[1235]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 15 08:12:38 server sshd[1236]: Failed password for root from 192.168.1.100 port 22 ssh2
+May 15 08:12:40 server sshd[1237]: Failed password for admin from 192.168.1.100 port 22 ssh2
+May 15 08:12:42 server sshd[1238]: Failed password for admin from 192.168.1.100 port 22 ssh2
+May 15 08:15:01 server sshd[1240]: Accepted publickey for ubuntu from 10.0.0.5 port 54321 ssh2
+May 15 08:15:02 server sshd[1241]: session opened for user ubuntu by (uid=0)
+May 15 09:00:00 server apache[2345]: GET /wp-admin/admin-ajax.php HTTP/1.1 404 123 "-" "Mozilla/5.0"
+May 15 09:00:01 server apache[2346]: GET /wp-login.php HTTP/1.1 200 456 "-" "Mozilla/5.0"
+May 15 09:00:02 server apache[2347]: POST /xmlrpc.php HTTP/1.1 200 789 "-" "python-requests/2.28"
+May 15 09:00:03 server apache[2348]: GET /?cmd=id HTTP/1.1 200 12 "-" "curl/7.68"
+May 15 09:00:04 server apache[2349]: GET /?cmd=cat%20/etc/passwd HTTP/1.1 200 1024 "-" "curl/7.68"
+May 15 09:30:00 server sshd[1250]: Accepted password for john from 10.0.0.10 port 44321 ssh2
+May 15 09:30:01 server sshd[1251]: session opened for user john by (uid=0)
+May 15 10:00:00 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=... SRC=203.0.113.5 DST=10.0.0.1
+May 15 10:00:05 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=... SRC=198.51.100.22 DST=10.0.0.1
+May 15 10:05:00 server sshd[1260]: Failed password for invalid user admin from 203.0.113.5 port 22 ssh2
+May 15 10:05:02 server sshd[1261]: Failed password for invalid user root from 198.51.100.22 port 22 ssh2
+May 15 11:00:00 server apache[2350]: GET / HTTP/1.1 200 1234 "-" "Mozilla/5.0"
+May 15 11:00:01 server apache[2351]: POST /api/v1/login HTTP/1.1 200 89 "-" "curl/7.68"
